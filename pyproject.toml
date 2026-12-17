@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "effaceur"
+version = "1.0.0"
+description = "Effacer son empreinte numérique : demandes RGPD aux courtiers en données et ménage dans plusieurs boîtes mail."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Effaceur" }]
+# Dépendances embarquées dans l'appli par `flet build` (garder la liste courte)
+dependencies = [
+    "flet==1.1.3",
+    "cryptography>=42",
+]
+
+[project.optional-dependencies]
+dev = [
+    "flet-cli==1.1.3",
+    "flet-desktop==1.1.3",
+    "pytest>=8",
+    "pymap>=0.36",
+    "aiosmtpd>=1.4",
+    "pyyaml>=6",
+]
+
+[project.scripts]
+effaceur-cli = "effaceur.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["effaceur*"]
+
+[tool.setuptools.package-data]
+effaceur = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
+
+# --- flet build (Windows, macOS, Linux, Android, iOS) ------------------------
+[tool.flet]
+org = "fr.effaceur"
+product = "Effaceur"
+company = "Effaceur"
+copyright = "Copyright (C) 2026 Effaceur - licence MIT"
+
+[tool.flet.app]
+path = "src"
+module = "main"
+
+[tool.flet.android]
+split_per_abi = false
+
+[tool.flet.android.permission]
+"android.permission.INTERNET" = true
+
+[tool.flet.macos.entitlement]
+"com.apple.security.network.client" = true
+"com.apple.security.network.server" = true   # boucle locale OAuth Google
+"com.apple.security.files.user-selected.read-write" = true

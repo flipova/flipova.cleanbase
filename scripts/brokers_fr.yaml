@@ -1,0 +1,134 @@
+brokers:
+- id: sirdata
+  name: Sirdata SAS
+  email: dpo@sirdata.fr
+  website: https://www.sirdata.com/
+  opt_out_url: https://www.sirdata.com/en/rights-exercise-cookies
+  region: eu
+  category: marketing
+  hq: France (Paris)
+  holds: Profils publicitaires liés à un cookie et à un hash de l'email / du téléphone
+  verification: Peut demander l'identifiant de cookie Sirdata (récupérable sur la page opt_out_url) pour retrouver le profil
+  notes: Data broker publicitaire français. Si Sirdata répond qu'il lui faut l'ID de cookie, ouvrir opt_out_url dans chaque navigateur utilisé et lui renvoyer l'identifiant affiché.
+  sources:
+  - https://www.sirdata.com/privacy/
+  researched: '2026-11-23'
+- id: weborama
+  name: Weborama
+  email: privacy@weborama.com
+  website: https://weborama.com/
+  region: eu
+  category: marketing
+  hq: France (Paris)
+  holds: Segments d'audience / DMP publicitaire
+  notes: Ad-tech / DMP française, membre du TCF de l'IAB Europe. Adresse du DPO publiée dans sa politique de confidentialité.
+  sources:
+  - https://www.weborama.com/privacy
+  - https://datarequests.org/company/weborama
+  researched: '2026-11-23'
+- id: ogury
+  name: Ogury Limited
+  email: dpo@ogury.co
+  website: https://ogury.com/
+  region: eu
+  category: device-id-only
+  hq: Royaume-Uni / France
+  holds: Données publicitaires mobiles liées à l'identifiant publicitaire de l'appareil
+  verification: Ne collecte pas le nom ni l'email ; demande en général l'identifiant publicitaire mobile (IDFA / AAID)
+  notes: Ad-tech mobile fondée en France. Sur Android/iOS, réinitialiser ou supprimer l'identifiant publicitaire bloque aussi le profilage futur.
+  sources:
+  - https://ogury.com/?p=2334
+  researched: '2026-11-23'
+- id: numberly
+  name: 1000mercis Group (Numberly)
+  email: dpo@numberly.com
+  website: https://numberly.com/
+  region: eu
+  category: marketing
+  countries:
+  - FR
+  hq: France (Paris)
+  notes: Marketing data / CRM onboarding français.
+  sources:
+  - https://www.datarequests.org/company/numberly/
+  researched: '2026-11-23'
+- id: kaspr
+  name: KASPR SAS
+  email: privacy@kaspr.io
+  website: https://www.kaspr.io/
+  opt_out_url: https://kaspr.privacy.saymine.io/kaspr
+  region: eu
+  category: marketing
+  hq: France (Paris)
+  holds: Coordonnées pro (email, téléphone) extraites de LinkedIn et d'autres sources
+  notes: Base de prospection B2B française. Le portail opt_out_url (choisir "Delete my data") est leur canal préféré et prévient aussi les utilisateurs de Kaspr qui ont enregistré tes coordonnées.
+  sources:
+  - https://help.kaspr.io/en/articles/8813768-how-to-remove-your-data-from-kaspr-database
+  - https://www.datarequests.org/company/kaspr/
+  researched: '2026-11-23'
+- id: idaia-cartegie
+  name: IDAIA (Cartégie)
+  email: dpo@cartegie.com
+  website: https://www.idaia.group/
+  region: eu
+  category: marketing
+  countries:
+  - FR
+  hq: France
+  notes: Groupe de fichiers de prospection français (Cartégie). Cité dans des plaintes à la CNIL comme fournisseur de fichiers à des opérateurs télécoms.
+  sources:
+  - https://datarequests.org/company/idaia-group
+  researched: '2026-11-23'
+- id: sls-data
+  name: SLS Data
+  email: dpo@sls-data.com
+  website: https://www.sls-data.com
+  region: eu
+  category: marketing
+  countries:
+  - FR
+  hq: France
+  notes: Fournisseur français de fichiers / données de prospection.
+  sources:
+  - https://datarequests.org/company/sls-data
+  researched: '2026-11-23'
+- id: base-plus
+  name: Base Plus SAS
+  email: dpo@base-plus.fr
+  website: https://www.base-plus.fr
+  region: eu
+  category: marketing
+  countries:
+  - FR
+  hq: France
+  notes: Vendeur français de fichiers de prospection.
+  sources:
+  - https://datarequests.org/company/base-plus
+  researched: '2026-11-23'
+- id: liveramp-fr
+  name: LiveRamp France SAS
+  email: cil@liveramp.com
+  website: https://liveramp.fr/
+  region: eu
+  category: marketing
+  countries:
+  - FR
+  hq: France
+  notes: Entité française de LiveRamp (onboarding de données hors ligne). La maison mère est déjà dans la liste intégrée (privacy@liveramp.com) ; cette entrée vise le responsable de traitement français.
+  sources:
+  - https://datarequests.org/company/liveramp-fr
+  researched: '2026-11-23'
+- id: societeinfo
+  name: Smart Data (SocieteInfo)
+  email: dpo@societeinfo.com
+  website: https://societeinfo.com/
+  region: eu
+  category: marketing
+  countries:
+  - FR
+  hq: France (Issy-les-Moulineaux)
+  holds: Emails pro (y compris déduits, ex. prenom.nom@entreprise) et données de dirigeants issues de sources publiques
+  notes: Leur politique indique que la suppression passe par un formulaire web ; si le DPO renvoie vers ce formulaire, le remplir (voir leur page vie privée).
+  sources:
+  - https://societeinfo.com/app/privacy
+  researched: '2026-11-23'
