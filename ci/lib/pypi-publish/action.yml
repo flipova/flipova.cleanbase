@@ -1,0 +1,25 @@
+# corral-ci-lib pypi-publish v1 sha256:747cb9c040b2e83f
+name: pypi-publish
+description: 'Builds the distribution (python -m build) and publishes it to PyPI with trusted publishing (no token).'
+inputs:
+  working-directory:
+    description: 'Directory of the project (pyproject.toml)'
+    default: '.'
+  repository-url:
+    description: 'Empty for PyPI; https://test.pypi.org/legacy/ for TestPyPI'
+    default: ''
+runs:
+  using: composite
+  steps:
+    - name: Build the distribution
+      shell: bash
+      working-directory: ${{ inputs.working-directory }}
+      run: |
+        set -euo pipefail
+        python -m pip install --upgrade build
+        python -m build
+    - name: Publish to PyPI (trusted publishing)
+      uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3
+      with:
+        packages-dir: ${{ inputs.working-directory }}/dist
+        repository-url: ${{ inputs.repository-url }}
