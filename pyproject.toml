@@ -7,7 +7,7 @@ name = "effaceur"
 version = "1.0.0"
 description = "Effacer son empreinte numérique : demandes RGPD aux courtiers en données et ménage dans plusieurs boîtes mail."
 readme = "README.md"
-license = { text = "MIT" }
+license = "MIT"
 requires-python = ">=3.10"
 authors = [{ name = "Effaceur" }]
 # Dépendances embarquées dans l'appli par `flet build` (garder la liste courte)
