@@ -1,0 +1,20 @@
+# Managed by Corral. Few, grouped, unhurried pull requests: every PR runs the pipeline.
+# GitHub Actions are NOT listed on purpose: .github/workflows/release.yml is the Corral model (a bot edit fails its
+# integrity job); its action versions move with Corral (`corral release doctor --fix`).
+version: 2
+updates:
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 2
+    commit-message:
+      prefix: "chore(deps)"
+    cooldown:
+      default-days: 7
+    groups:
+      minor-and-patch:
+        update-types: [minor, patch]
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
